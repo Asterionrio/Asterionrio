@@ -21,7 +21,7 @@
  
 ` c+h только для друзей и друзей друзей`
 
-` intp-t , melancholic , sx/sp 5w4 (513) , chaotic-evil , lvef, Lii`
+` intj , phlegmatic-choleric , sx/sp 1w9 (153) , lawful-evil , lvef, Lii`
   <br clear="left"/>
 
 
