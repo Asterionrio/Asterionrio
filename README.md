@@ -21,7 +21,7 @@
  
 ` c+h только для друзей и друзей друзей`
 
-` entj , phlegmatic-choleric , sx/sp 1w9 (135) , lawful-evil , vlfe, LIE`
+` entj , phlegmatic-choleric , so/sp 1w2 (135) , lawful-evil , vlfe, LIE`
   <br clear="left"/>
 
 
